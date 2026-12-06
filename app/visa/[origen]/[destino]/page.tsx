@@ -21,6 +21,24 @@ export function generateStaticParams() {
   return [];
 }
 
+// Enable only partner-approved routes after checking eligibility by residence.
+function travelInsuranceAffiliateUrl(origin: string, destination: string): string | null {
+  const config = process.env.TRAVEL_INSURANCE_AFFILIATE_ROUTES;
+  if (!config || origin === destination) return null;
+  try {
+    const routes: unknown = JSON.parse(config);
+    const route = `${origin}/${destination}`;
+    if (!routes || typeof routes !== "object" || Array.isArray(routes) ||
+        !Object.prototype.hasOwnProperty.call(routes, route)) return null;
+    const target = (routes as Record<string, unknown>)[route];
+    if (typeof target !== "string") return null;
+    const url = new URL(target);
+    return url.protocol === "https:" && !url.username && !url.password ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
 type EmojiLabel = { emoji: string; label: string };
 
 const extractEmojiAndLabel = (display: string): EmojiLabel => {
@@ -112,6 +130,7 @@ export default function VisaDetailPage({ params }: { params: { origen: string; d
   const originSlug = origin.canonicalSlug;
   const destinationSlug = destinationResolution.canonicalSlug;
   const isDomesticTrip = originSlug === destinationSlug;
+  const insuranceAffiliateUrl = travelInsuranceAffiliateUrl(originSlug, destinationSlug);
   const originNameEs = data.origin_name_es || origin.entry.name_es;
   const normalizedRequirement = normalizeRequirement(destination.requirement);
   const { emoji, label } = normalizedRequirement
@@ -204,6 +223,17 @@ export default function VisaDetailPage({ params }: { params: { origen: string; d
         destinationName={destination.name_es}
         isDomesticTrip={isDomesticTrip}
       />
+
+      {insuranceAffiliateUrl && (
+        <aside className="rounded-lg border border-slate-200 p-5 text-slate-700" aria-label="Enlace de afiliado">
+          <h2 className="font-semibold text-slate-900">Seguro de viaje a {destination.name_es}</h2>
+          <p className="mt-1 text-sm">Antes de cotizar, verifica que el seguro esté disponible para tu país de residencia y tu itinerario.</p>
+          <a href={insuranceAffiliateUrl} rel="sponsored nofollow" className="mt-2 inline-block font-semibold text-cyan-700 underline">
+            Cotizar seguro de viaje
+          </a>
+          <p className="mt-2 text-sm text-slate-600">Enlace de afiliado: si contratas a través de él, podemos recibir una comisión. No es un enlace oficial de visados.</p>
+        </aside>
+      )}
 
       {!isDomesticTrip && (
         <div className="card p-6 space-y-4">
