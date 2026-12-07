@@ -139,5 +139,28 @@
       "United States",
       "United Kingdom"
     ]
+  },
+  {
+    "id": "australia-onshore-charge-2026",
+    "destination": "Australia",
+    "title": "Recargo de AUD 1.500 para determinadas solicitudes dentro de Australia",
+    "effectiveFrom": "2026-11-28",
+    "verifiedAt": "2026-12-07",
+    "text": "El recargo se aplica a ciertos trámites de estudiante, pareja, familia y visas provisionales cuando el solicitante está en Australia. En algunas solicitudes combinadas también aplica si el solicitante principal está en Australia. No se aplica a una solicitud turística por el solo hecho de presentarla dentro del país. Por separado, la tasa base de la subclase humanitaria 202 pasó de AUD 570 a AUD 580. Revisa la tabla de clases y componentes del cobro en la norma oficial.",
+    "source": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html"
+  },
+  {
+    "id": "malaysia-india-visa-2027",
+    "destination": "Malaysia",
+    "origins": [
+      "India"
+    ],
+    "title": "India: termina la exención de visa el 31 de diciembre de 2026",
+    "effectiveFrom": "2027-01-01",
+    "verifiedAt": "2026-12-07",
+    "source": "https://www.kln.gov.my/web/ind_new-delhi/post/-9",
+    "text": "Para entrar desde el 1 de enero de 2027 se requiere una visa válida antes de la llegada. El portal oficial MyVISA recibe solicitudes desde el 1 de diciembre de 2026. La exención se mantiene para las entradas elegibles hasta el 31 de diciembre de 2026.",
+    "applicationUrl": "https://malaysiavisa.imi.gov.my/",
+    "applicationLabel": "Solicitar en MyVISA"
   }
 ]
