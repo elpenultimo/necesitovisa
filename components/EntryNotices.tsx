@@ -12,6 +12,8 @@ type Notice = {
   effectiveFrom?: string;
   verifiedAt: string;
   source: string;
+  applicationUrl?: string;
+  applicationLabel?: string;
 };
 
 function formatDate(value: string) {
@@ -48,6 +50,11 @@ export function EntryNotices({ origin, destination, requirementType }: {
         <article key={notice.id} className="border-t border-slate-200 pt-4 space-y-2 text-sm text-slate-700">
           <h3 className="font-semibold text-slate-900">{notice.title}</h3>
           <p>{notice.text}</p>
+          {notice.applicationUrl && notice.applicationLabel && (
+            <a href={notice.applicationUrl} target="_blank" rel="noopener noreferrer" className="underline text-sky-700">
+              {notice.applicationLabel}
+            </a>
+          )}
           {notice.effectiveFrom && <p>Fecha de aplicación: {formatDate(notice.effectiveFrom)}.</p>}
           <p className="text-slate-500">Verificado el {formatDate(notice.verifiedAt)}. <a href={notice.source} target="_blank" rel="noopener noreferrer" className="underline text-sky-700">Fuente oficial</a></p>
         </article>

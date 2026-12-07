@@ -905,6 +905,15 @@
       "verifiedAt": "2026-11-16",
       "source": "https://www.immigration.govt.nz/about-us/news-centre/visa-waiver-travel-changes-for-kuwait-nationals/",
       "note": "Suspensión temporal para visitas por vía aérea con pasaporte kuwaití. Desde las 23:59 del 12 de noviembre de 2026 hasta las 23:59 del 11 de febrero de 2027, hora de Nueva Zelanda, salvo prórroga, se debe obtener la visa correspondiente antes de viajar. Una NZeTA ya emitida no sirve para esta vía de visita. Las visas vigentes conservan su validez. Para escalas, comprueba las reglas específicas de tránsito."
+    },
+    {
+      "origin": "Montenegro",
+      "destination": "Turkey",
+      "requirement": "visa required",
+      "effectiveFrom": "2026-12-07",
+      "verifiedAt": "2026-12-07",
+      "source": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+      "note": "Desde el 7 de diciembre de 2026, los titulares de pasaportes ordinarios de Montenegro deben obtener una visa. Los pasaportes oficiales mantienen la exención de hasta 90 días dentro de un período de 180 días."
     }
   ]
 }
