@@ -1,6 +1,8 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
 import { Metadata } from "next";
+import { unstable_noStore as noStore } from "next/cache";
+import transitions from "@/data/visa-transitions.json";
 import { listAll, resolveOrigin } from "@/lib/countryIndex";
 import { normalizeRequirement } from "@/lib/visaRequirement";
 import { readVisaDataByKey } from "@/lib/visaData";
@@ -38,6 +40,7 @@ export default function VisaOriginPage({ params }: { params: { origen: string } 
   }
 
   const { entry } = resolved;
+  if (transitions.some(change => change.origin === entry.key)) noStore();
   const visaData = readVisaDataByKey(entry.key);
   if (!visaData) return notFound();
 

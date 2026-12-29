@@ -350,7 +350,7 @@
       ],
       [
         "Estancia",
-        "Hasta 90 días en el país, conforme a las condiciones del visado."
+        "Hasta 90 días de estancia efectiva en total durante la validez de la visa de múltiples entradas; no 90 días por cada entrada."
       ],
       [
         "Propósito",
@@ -367,6 +367,10 @@
       [
         "Fecha de ampliación",
         "México: desde el 5/11/2026 según su SRE. Para las otras tres nacionalidades se confirma elegibilidad vigente, sin fecha exacta publicada en el portal saudí."
+      ],
+      [
+        "Reglamento del 25/12/2026",
+        "La visa turística de una entrada tiene validez de tres meses y estancia de 90 días. Comprueba la modalidad que te conceden y sus condiciones."
       ]
     ],
     "steps": [
@@ -382,6 +386,10 @@
       [
         "¿También puedo pedir visa a la llegada?",
         "Esta guía confirma la eVisa. Comprueba las condiciones de la visa a la llegada con las autoridades saudíes y la aerolínea antes de depender de esa alternativa."
+      ],
+      [
+        "¿Hay vías por visas o residencias de otros países?",
+        "El artículo 6 contempla casos específicos y familiares acompañantes, sujetos a condiciones. Consulta el reglamento y confirma con la autoridad saudí y la aerolínea el canal disponible para tu documento."
       ]
     ],
     "applyUrl": "https://visa.visitsaudi.com/",
@@ -397,6 +405,10 @@
       [
         "SRE de México: aplicación desde el 5/11/2026",
         "https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/277-arabia-saudita"
+      ],
+      [
+        "Umm al-Qura: reglamento turístico del 25/12/2026",
+        "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689"
       ]
     ],
     "verifiedAt": "2026-11-09"

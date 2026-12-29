@@ -1,7 +1,9 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { Metadata } from "next";
+import { unstable_noStore as noStore } from "next/cache";
+import transitions from "@/data/visa-transitions.json";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { resolveOrigin } from "@/lib/countryIndex";
+import { listAll, resolveOrigin } from "@/lib/countryIndex";
 import { normalizeRequirement } from "@/lib/visaRequirement";
 import { readVisaDataByKey, resolveDestinationBySlug } from "@/lib/visaData";
 import { VisaRequirementBadge } from "@/components/VisaRequirementBadge";
@@ -18,7 +20,11 @@ export const runtime = "nodejs";
 // A new deployment invalidates these pages when the visa dataset changes.
 export const revalidate = 86400;
 export function generateStaticParams() {
-  return [];
+  const countries = listAll();
+  return transitions.map(change => ({
+    origen: countries.find(country => country.key === change.origin)!.slug_es,
+    destino: countries.find(country => country.key === change.destination)!.slug_es,
+  }));
 }
 
 type EmojiLabel = { emoji: string; label: string };
@@ -109,6 +115,7 @@ export default function VisaDetailPage({ params }: { params: { origen: string; d
   }
 
   const { destination } = destinationResolution;
+  if (transitions.some(change => change.origin === origin.entry.key && change.destination === destination.key)) noStore();
   const originSlug = origin.canonicalSlug;
   const destinationSlug = destinationResolution.canonicalSlug;
   const isDomesticTrip = originSlug === destinationSlug;

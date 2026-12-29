@@ -1,5 +1,49 @@
 export const newsEditions = [
 {
+  "slug": "cambios-visas-21-29-diciembre-2026",
+  "title": "Actualización de visas y entrada al 29 de diciembre de 2026",
+  "period": "21 al 29 de diciembre de 2026",
+  "summary": "Exención futura China → Uruguay, tasas consulares chinas en Barbados, reglamento turístico saudí y prórroga dominicana de pasaportes. Verificación: 29/12/2026, America/Santiago.",
+  "changes": [
+    {
+      "title": "Uruguay · Exención futura para ciudadanos chinos",
+      "explanation": "Desde el 1 de enero de 2027, titulares de pasaporte ordinario chino con chip electrónico quedan exentos de visa para turismo o negocios por hasta 90 días, prorrogables por otros 90 previa solicitud. Solo se admite este régimen por los aeropuertos de Carrasco y Laguna del Sauce y los puertos de Montevideo, Colonia del Sacramento y Carmelo. No cubre congresos, convenciones, seminarios, residencia, estudio ni trabajo. Hasta esa fecha, confirma el régimen anterior y sus excepciones con el consulado.",
+      "action": "Comprueba el chip del pasaporte, propósito y punto de entrada. La prórroga de estancia se solicita; no equivale a 180 días automáticos.",
+      "source": "https://medios.presidencia.gub.uy/legal/2026/resoluciones/12/mrree_548.pdf",
+      "sourceLabel": "Presidencia de Uruguay: resolución del 22/12",
+      "route": "/visa/china/uruguay",
+      "routeLabel": "China → Uruguay"
+    },
+    {
+      "title": "China · Reducción de tasas en la sede de Barbados",
+      "explanation": "La Embajada de China en Barbados confirmó la reducción temporal de tasas hasta el 31 de diciembre de 2027. Su tabla para solicitudes tramitadas en esa sede y expresada en dólares de Barbados (BBD) distingue nacionalidad, entradas y duración. Consulta la tarifa de tu sede: estos importes no se deben aplicar automáticamente a solicitudes presentadas en Chile u otros países. La reducción de tasas no cambia la necesidad de visa según el pasaporte y propósito.",
+      "action": "Usa la tabla oficial de la embajada donde presentarás tu solicitud.",
+      "source": "https://bb.china-embassy.gov.cn/eng/lsyws/202612/t20261225_12086657.htm",
+      "sourceLabel": "Embajada de China en Barbados: aviso del 25/12",
+      "route": "/visa/barbados/china",
+      "routeLabel": "Barbados → China"
+    },
+    {
+      "title": "Arabia Saudita · Nuevo reglamento turístico",
+      "explanation": "La norma publicada el 25 de diciembre de 2026 contempla visa turística de una entrada con validez de tres meses y estancia de 90 días, o múltiples entradas con validez de un año y un total de 90 días de estancia efectiva durante esa vigencia. El artículo 6 prevé vías condicionadas por visa de visita vigente de EE. UU., Reino Unido o Schengen, residencia en los territorios allí enumerados y residencia del CCG válida al menos tres meses. Confirma tu caso y canal con la autoridad y la aerolínea: no basta tener cualquier visa o residencia extranjera. Se exige pasaporte con seis meses de vigencia, salvo convenio aplicable, y seguro médico aprobado. La tasa de visa es SAR 300; pueden existir otros cargos.",
+      "action": "Verifica visa concedida, estancia acumulada y vía aplicable. La elegibilidad depende de más datos que la nacionalidad.",
+      "source": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689",
+      "sourceLabel": "Umm al-Qura: texto íntegro del reglamento",
+      "route": "/documentos/evisa-arabia-saudi",
+      "routeLabel": "Guía de eVisa saudí"
+    },
+    {
+      "title": "República Dominicana · Pasaporte válido durante todo el viaje",
+      "explanation": "El memorándum DGM 0018605 del 1 de diciembre de 2026 extiende hasta el 31 de diciembre de 2027 la excepción turística: nacionales de la Unión Europea, Reino Unido, Canadá, Estados Unidos, Brasil, Chile, Argentina, Colombia y Ecuador pueden usar pasaporte vigente durante toda la estadía y salida, sin exigir seis meses adicionales. Incluye a otras nacionalidades con capacidad legal de ingresar a esos países; confirma el documento que acredita esa condición. Para otros casos rige la exigencia general de seis meses. Esta excepción no concede por sí sola exención de visa.",
+      "action": "Comprueba nacionalidad o autorización de ingreso a un país beneficiario y conserva pasaporte vigente hasta la salida.",
+      "source": "https://d2wsgnpmkga52i.cloudfront.net/assets/media/Memo_No_0018605_Extension_disposiciones_Resolucion_DGM_01_2024.pdf",
+      "sourceLabel": "Migración: memorándum enlazado por Turismo",
+      "route": "/visa/chile/republica-dominicana",
+      "routeLabel": "Chile → República Dominicana"
+    }
+  ]
+},
+{
   "slug": "cambios-visas-9-16-noviembre-2026",
   "title": "Cambios de visas y entrada del 9 al 16 de noviembre de 2026",
   "period": "9 al 16 de noviembre de 2026",

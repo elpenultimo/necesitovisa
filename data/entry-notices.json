@@ -162,5 +162,43 @@
     "text": "Para entrar desde el 1 de enero de 2027 se requiere una visa válida antes de la llegada. El portal oficial MyVISA recibe solicitudes desde el 1 de diciembre de 2026. La exención se mantiene para las entradas elegibles hasta el 31 de diciembre de 2026.",
     "applicationUrl": "https://malaysiavisa.imi.gov.my/",
     "applicationLabel": "Solicitar en MyVISA"
+  },
+  {
+    "id": "uruguay-china-waiver-2027",
+    "destination": "Uruguay",
+    "origins": [
+      "China"
+    ],
+    "title": "Desde el 1 de enero de 2027: exención para pasaporte chino electrónico",
+    "effectiveFrom": "2027-01-01",
+    "verifiedAt": "2026-12-29",
+    "text": "Desde el 1 de enero de 2027, titulares de pasaporte ordinario chino con chip electrónico quedan exentos de visa para turismo o negocios por hasta 90 días, prorrogables por otros 90 previa solicitud. Solo se admite este régimen por los aeropuertos de Carrasco y Laguna del Sauce y los puertos de Montevideo, Colonia del Sacramento y Carmelo. No cubre congresos, convenciones, seminarios, residencia, estudio ni trabajo. Hasta esa fecha, confirma el régimen anterior y sus excepciones con el consulado.",
+    "source": "https://medios.presidencia.gub.uy/legal/2026/resoluciones/12/mrree_548.pdf"
+  },
+  {
+    "id": "china-visa-fees-barbados-2027",
+    "destination": "China",
+    "title": "Tasas reducidas hasta 2027: solicitudes en Barbados",
+    "verifiedAt": "2026-12-29",
+    "text": "La Embajada de China en Barbados confirmó la reducción temporal de tasas hasta el 31 de diciembre de 2027. Su tabla para solicitudes tramitadas en esa sede y expresada en dólares de Barbados (BBD) distingue nacionalidad, entradas y duración. Consulta la tarifa de tu sede: estos importes no se deben aplicar automáticamente a solicitudes presentadas en Chile u otros países. La reducción de tasas no cambia la necesidad de visa según el pasaporte y propósito.",
+    "source": "https://bb.china-embassy.gov.cn/eng/lsyws/202612/t20261225_12086657.htm"
+  },
+  {
+    "id": "saudi-tourist-regulation-dec-2026",
+    "destination": "Saudi Arabia",
+    "title": "Reglamento turístico publicado el 25 de diciembre de 2026",
+    "effectiveFrom": "2026-12-25",
+    "verifiedAt": "2026-12-29",
+    "text": "La norma publicada el 25 de diciembre de 2026 contempla visa turística de una entrada con validez de tres meses y estancia de 90 días, o múltiples entradas con validez de un año y un total de 90 días de estancia efectiva durante esa vigencia. El artículo 6 prevé vías condicionadas por visa de visita vigente de EE. UU., Reino Unido o Schengen, residencia en los territorios allí enumerados y residencia del CCG válida al menos tres meses. Confirma tu caso y canal con la autoridad y la aerolínea: no basta tener cualquier visa o residencia extranjera. Se exige pasaporte con seis meses de vigencia, salvo convenio aplicable, y seguro médico aprobado. La tasa de visa es SAR 300; pueden existir otros cargos.",
+    "source": "https://www.uqn.gov.sa/decisions-and-regulations/rules-and-regulations/4002689"
+  },
+  {
+    "id": "dominican-passport-exception-2027",
+    "destination": "Dominican Republic",
+    "title": "Turismo: excepción de vigencia del pasaporte hasta diciembre de 2027",
+    "effectiveFrom": "2026-12-01",
+    "verifiedAt": "2026-12-29",
+    "text": "El memorándum DGM 0018605 del 1 de diciembre de 2026 extiende hasta el 31 de diciembre de 2027 la excepción turística: nacionales de la Unión Europea, Reino Unido, Canadá, Estados Unidos, Brasil, Chile, Argentina, Colombia y Ecuador pueden usar pasaporte vigente durante toda la estadía y salida, sin exigir seis meses adicionales. Incluye a otras nacionalidades con capacidad legal de ingresar a esos países; confirma el documento que acredita esa condición. Para otros casos rige la exigencia general de seis meses. Esta excepción no concede por sí sola exención de visa.",
+    "source": "https://d2wsgnpmkga52i.cloudfront.net/assets/media/Memo_No_0018605_Extension_disposiciones_Resolucion_DGM_01_2024.pdf"
   }
 ]
