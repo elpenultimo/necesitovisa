@@ -1,0 +1,22 @@
+[
+  {
+    "origin": "China",
+    "destination": "Uruguay",
+    "requirement": "90",
+    "effectiveAt": "2027-01-01T00:00:00-03:00",
+    "effectiveFrom": "2027-01-01",
+    "verifiedAt": "2026-12-29",
+    "source": "https://medios.presidencia.gub.uy/legal/2026/resoluciones/12/mrree_548.pdf",
+    "note": "Desde el 1 de enero de 2027, titulares de pasaporte ordinario chino con chip electrónico quedan exentos de visa para turismo o negocios por hasta 90 días, prorrogables por otros 90 previa solicitud. Solo se admite este régimen por los aeropuertos de Carrasco y Laguna del Sauce y los puertos de Montevideo, Colonia del Sacramento y Carmelo. No cubre congresos, convenciones, seminarios, residencia, estudio ni trabajo. Hasta esa fecha, confirma el régimen anterior y sus excepciones con el consulado."
+  },
+  {
+    "origin": "India",
+    "destination": "Malaysia",
+    "requirement": "visa required",
+    "effectiveAt": "2027-01-01T00:00:00+08:00",
+    "effectiveFrom": "2027-01-01",
+    "verifiedAt": "2026-12-29",
+    "source": "https://www.kln.gov.my/web/ind_new-delhi/post/-9",
+    "note": "Para entrar desde el 1 de enero de 2027 se requiere una visa válida antes de la llegada. El portal oficial MyVISA recibe solicitudes desde el 1 de diciembre de 2026. La exención se mantiene para las entradas elegibles hasta el 31 de diciembre de 2026."
+  }
+]

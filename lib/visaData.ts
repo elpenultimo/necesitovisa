@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import transitions from "@/data/visa-transitions.json";
 
 export type DestinationEntry = {
   key: string;
@@ -34,7 +35,7 @@ export function readVisaDataByKey(originKey: string): OriginVisaData | null {
   const filePath = path.join(dataDir, `${originKey}.json`);
   if (!fs.existsSync(filePath)) return null;
   const raw = fs.readFileSync(filePath, "utf8");
-  return JSON.parse(raw) as OriginVisaData;
+  return applyVisaTransitions(JSON.parse(raw) as OriginVisaData);
 }
 
 export function resolveDestinationBySlug(
@@ -47,4 +48,24 @@ export function resolveDestinationBySlug(
   const destination = data.destinations.find((dest) => dest.key === key);
   if (!destination) return null;
   return { canonicalSlug, destination };
+}
+
+// Future rules become active when data is read after their destination-local start.
+// Pages affected by transitions bypass the route cache so midnight changes are immediate.
+export function applyVisaTransitions(data: OriginVisaData, now = new Date()): OriginVisaData {
+  for (const change of transitions) {
+    if (change.origin !== data.origin_key || now.getTime() < Date.parse(change.effectiveAt)) continue;
+    const destination = data.destinations.find(entry => entry.key === change.destination);
+    if (!destination) continue;
+    destination.requirement = change.requirement;
+    destination.override = {
+      source: change.source,
+      verifiedAt: change.verifiedAt,
+      effectiveFrom: change.effectiveFrom,
+      expiresAt: null,
+      note: change.note,
+    };
+    if (data.raw) data.raw.destinations[change.destination] = change.requirement;
+  }
+  return data;
 }
